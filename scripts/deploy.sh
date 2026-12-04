@@ -8,6 +8,8 @@
 # no signature page, no README, no deploy files) into /opt/readark/www/site, swapping the
 # directory atomically. nginx runs in its own compose project there; Caddy (JuckBox's)
 # proxies readark.eu to it. Nothing under /opt/juckbox is touched.
+# /opt/readark/www/download (Atlas downloads, published from the Atlas repo) sits next to
+# www/site, outside the swapped directory: only www/site, site.new and site.old are replaced.
 set -euo pipefail
 
 VPS="root@144.91.115.219"

@@ -38,6 +38,8 @@ Company details (legal name Karaokur OÜ, registry code, address, LinkedIn links
 **readark.eu** is served from the Contabo VPS (144.91.115.219), the same machine as JuckBox, in its own compartment:
 
 - `/opt/readark` on the server: `docker-compose.yml` + `nginx.conf` (copies of `deploy/`), and `www/site/` with the files. Own compose project `readark`, container `readark-site`, own network `readark_default`, no published ports.
+- `www/download/` next to `www/site/` holds the Atlas app downloads and update manifests (served at `/download/`). They are published from the Atlas repo, not from here; the site deploy never touches that folder.
+- `/voice/` and `/atlas/` are proxied to the Atlas voice and licensing containers on `readark_default` (see `deploy/nginx.conf`). Both are resolved per request, so the site still starts when they are down.
 - JuckBox's Caddy container (owner of ports 80/443) is joined to `readark_default` and has a `readark.eu` block in `/opt/juckbox/Caddyfile`, plus the network in `/opt/juckbox/docker-compose.deploy.yml`. That is the only shared touch point; TLS comes from Caddy automatically.
 - Ship a new version with `bash scripts/deploy.sh` (ships HEAD; pass a ref to ship something else). It uses `git archive`, so `.gitattributes` decides what goes: the signature page, its assets, README and deploy files stay out.
 - DNS: `readark.eu` and `www.readark.eu` A records point at the VPS (Hostinger DNS, which also holds the Google Workspace MX records).
