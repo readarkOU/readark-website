@@ -1,5 +1,28 @@
-/* readark — shared behaviour: nav state, mobile menu, scroll reveal */
+/* readark — shared behaviour: language, nav state, mobile menu, scroll reveal */
 (function () {
+  /* Language: the EN/TR switch (a.lang) stores the choice in atlas_lang, the same cookie
+     the Atlas pages under /atlas/ read. Without that cookie, a browser whose first language
+     is Turkish is sent from an English page to its Turkish copy; never the other way. */
+  var sw = document.querySelector("a.lang[hreflang]");
+  if (sw) {
+    var hasChoice = false;
+    try { hasChoice = /(?:^|;\s*)atlas_lang=/.test(document.cookie); } catch (e) {}
+    var pref = String((navigator.languages && navigator.languages[0]) || navigator.language || "").toLowerCase();
+    /* Coming from a Turkish page (or no cookies at all) means the EN choice could not be stored: stay. */
+    var fromTr = /\/tr\//.test(document.referrer) || navigator.cookieEnabled === false;
+    if (!hasChoice && !fromTr && document.documentElement.lang === "en" && sw.hreflang === "tr" && pref.indexOf("tr") === 0) {
+      location.replace(sw.href + location.hash);
+      return;
+    }
+    sw.addEventListener("click", function () {
+      try {
+        document.cookie = "atlas_lang=" + sw.hreflang + "; Path=/; Max-Age=31536000; SameSite=Lax" +
+          (location.protocol === "https:" ? "; Secure" : "");
+      } catch (e) {}
+      if (location.hash) sw.href = sw.href.split("#")[0] + location.hash;
+    });
+  }
+
   var nav = document.getElementById("nav");
   var toggle = document.getElementById("nav-toggle");
   var links = document.getElementById("nav-links");

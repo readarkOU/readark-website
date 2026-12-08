@@ -95,6 +95,11 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   padding: 9px 16px; border-radius: 999px;
 }
 .nav-links a.cta:hover { background: rgba(255,255,255,0.86); }
+.nav-links a.lang {
+  font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em;
+  padding: 6px 9px; border: 1px solid var(--line-2); border-radius: 999px;
+}
+.nav-links a.lang:hover { border-color: var(--white); }
 
 .nav-toggle {
   display: none; width: 40px; height: 40px; margin-right: -8px;
@@ -116,6 +121,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   }
   .nav.is-open .nav-links { opacity: 1; transform: none; pointer-events: auto; }
   .nav-links a { font-size: 22px; padding: 14px 0; width: 100%; border-bottom: 1px solid var(--line); }
+  .nav-links a.lang { font-size: 14px; padding: 18px 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; }
   .nav-links a.cta { margin-top: 16px; border-radius: 0; padding: 16px 0; text-align: center; border: 0; }
 }
 
