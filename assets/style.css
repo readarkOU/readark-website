@@ -530,6 +530,16 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .plan ul li + li { margin-top: 10px; }
 .plan ul li::before { content: ""; position: absolute; left: 0; top: 0.75em; width: 8px; height: 1px; background: var(--fg-3); }
 .plan .btn { margin-top: auto; align-self: flex-start; }
+/* Each card is a subgrid on five shared rows (title, description, price, list, button), so matching parts of the
+   two cards line up however many lines the text wraps to. Without subgrid the flex column above stays. */
+@supports (grid-template-rows: subgrid) {
+  .plans { grid-template-rows: auto auto auto 1fr auto; }
+  .plan { display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0; }
+  .plan > div { display: contents; }
+  .plan .for { margin-top: 0; } /* grid margins do not collapse: the h3's 10px bottom margin alone keeps the old gap */
+  .plan-price, .plan ul { margin-top: 24px; }
+  .plan .btn { margin-top: 24px; justify-self: start; align-self: end; }
+}
 .plans-note { color: var(--fg-3); font-size: 14px; max-width: 62ch; }
 .plans-note a, .detail .section-body p a { border-bottom: 1px solid var(--line-2); transition: border-color 0.2s; }
 .plans-note a:hover, .detail .section-body p a:hover { border-bottom-color: var(--fg); }
@@ -544,8 +554,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .ax-trust { grid-template-columns: 1fr; }
 }
 @media (max-width: 760px) {
-  .plans { grid-template-columns: 1fr; }
-  .plan .btn { align-self: stretch; justify-content: center; }
+  .plans { grid-template-columns: 1fr; grid-template-rows: none; }
+  .plan .btn { align-self: stretch; justify-self: stretch; justify-content: center; }
   .ax-hero-sub .page-actions .btn { flex: 1 1 auto; justify-content: center; min-height: 48px; }
   .ax-window { border-radius: 10px; }
   .ax-window-bar { height: 28px; grid-template-columns: 50px 1fr 50px; padding: 0 10px; }
