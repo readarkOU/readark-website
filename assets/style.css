@@ -530,6 +530,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .plan ul li + li { margin-top: 10px; }
 .plan ul li::before { content: ""; position: absolute; left: 0; top: 0.75em; width: 8px; height: 1px; background: var(--fg-3); }
 .plan .btn { margin-top: auto; align-self: flex-start; }
+.btn.is-soon { cursor: default; color: var(--fg-3); border-color: var(--line); }
+.btn.is-soon:active { transform: none; }
 /* Each card is a subgrid on five shared rows (title, description, price, list, button), so matching parts of the
    two cards line up however many lines the text wraps to. Without subgrid the flex column above stays. */
 @supports (grid-template-rows: subgrid) {
