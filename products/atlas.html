@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Atlas · readark</title>
-  <meta name="description" content="Atlas is a voice assistant by readark for people who run several Claude Code sessions at once. It follows every session, speaks only when one needs you, and runs the jobs you give it by voice.">
+  <meta name="description" content="Atlas is a voice assistant for busy people and small teams. Tell it what you need. It does the work, keeps track of everything and calls your name only when something needs you.">
   <link rel="canonical" href="https://readark.eu/products/atlas.html">
   <link rel="alternate" hreflang="en" href="https://readark.eu/products/atlas.html">
   <link rel="alternate" hreflang="tr" href="https://readark.eu/tr/products/atlas.html">
@@ -14,13 +14,15 @@
   <link rel="icon" type="image/png" sizes="192x192" href="../assets/img/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/img/apple-touch-icon.png">
   <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="readark">
   <meta property="og:title" content="Atlas · readark">
-  <meta property="og:description" content="A voice assistant for Claude Code. It follows every session, speaks only when one needs you, and runs the jobs you give it by voice.">
+  <meta property="og:description" content="Just say it. Atlas handles the rest. A voice assistant that does the work and speaks up only when something needs you.">
   <meta property="og:url" content="https://readark.eu/products/atlas.html">
-  <meta property="og:image" content="https://readark.eu/assets/img/og.png">
+  <meta property="og:image" content="https://readark.eu/assets/img/atlas/atlas-mac-en.jpg">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" as="image" href="../assets/img/atlas/atlas-mac-en.jpg">
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -44,96 +46,144 @@
 </header>
 
 <main>
-  <section class="page-hero">
+  <!-- Hero: what Atlas is, who it is for, the app itself -->
+  <section class="ax-hero">
     <div class="wrap">
       <div class="crumb mono"><a href="../index.html#products">Products</a><span>/</span><span>Atlas</span></div>
-      <h1>Atlas</h1>
-      <span class="status"><i></i>Early access</span>
-      <p class="lede">A voice assistant for Claude Code. It keeps track of your sessions and speaks only when one needs you.</p>
-      <div class="page-actions">
-        <a class="btn btn-solid" href="#pricing">See plans
-          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg>
-        </a>
-        <a class="btn btn-ghost" href="/atlas/">Download Atlas</a>
+      <div data-enter>
+        <p class="ax-eyebrow mono"><svg class="ax-mark" viewBox="0 0 41.102 32.21" aria-hidden="true"><path d="M41.102 0L41.102 32.21C36.172 32.17 32.182 28.16 32.182 23.22L32.182 8.99C32.182 4.05 36.172 0.04 41.102 0ZM32.182 16.091C32.182 24.978 24.978 32.182 16.091 32.182C7.204 32.182 0 24.978 0 16.091C0 7.204 7.204 0 16.091 0C24.978 0 32.182 7.204 32.182 16.091Z" fill="currentColor"/></svg><span translate="no">Atlas</span> · Voice assistant</p>
+        <h1>Just say it. <span class="thin">Atlas handles the rest.</span></h1>
       </div>
-    </div>
-  </section>
-
-  <section class="wrap">
-    <div class="facts reveal">
-      <div><span class="mono">Category</span><strong>Developer tools</strong></div>
-      <div><span class="mono">Works with</span><strong>Claude Code</strong></div>
-      <div><span class="mono">Runs on</span><strong>Mac, plus an Android phone app</strong></div>
-      <div><span class="mono">Languages</span><strong>English, Turkish</strong></div>
-    </div>
-  </section>
-
-  <section class="detail">
-    <div class="wrap section-grid">
-      <div class="section-head">
-        <span class="mono">Summary</span>
-        <h2>Quiet until a session needs you.</h2>
+      <div class="ax-hero-sub" data-enter style="--d: 0.12s">
+        <p>Atlas is a voice assistant for busy people and small teams. Tell it what you need. It does the work, keeps track of everything and calls your name only when something needs you.</p>
+        <div class="page-actions">
+          <a class="btn btn-solid" href="#listen">Hear Atlas
+            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5 3.2v9.6c0 .4.4.6.7.4l7.4-4.8a.5.5 0 0 0 0-.8L5.7 2.8c-.3-.2-.7 0-.7.4z"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#pricing">See plans</a>
+        </div>
       </div>
-      <div class="section-body">
-        <figure class="exchange reveal" aria-label="An example of how Atlas speaks up">
-          <p><span class="mono">Atlas</span><span>“Sam?”</span></p>
-          <p class="you"><span class="mono">You</span><span>“Yes?”</span></p>
-          <p><span class="mono">Atlas</span><span>“The billing session finished. Its tests pass.”</span></p>
-          <p><span class="mono">Atlas</span><span>“The migration session is waiting for your decision.”</span></p>
+      <div class="ax-stage" data-enter style="--d: 0.28s">
+        <figure class="ax-window">
+          <div class="ax-window-bar" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span>Atlas</span></div>
+          <img src="../assets/img/atlas/atlas-mac-en.jpg" width="2000" height="1281" fetchpriority="high"
+               alt="The Atlas window on a Mac: Atlas has just told Sam that the website draft is ready and a reply to the supplier is drafted. Below are two topics waiting to be told and the jobs Atlas is working on.">
         </figure>
-        <div class="reveal">
-          <h3>What it does</h3>
-          <p>Atlas follows every Claude Code session on your computer: which one finished, which one is waiting for a decision, which one is stuck. When something needs you, it says your name once. Answer, and it tells you what happened. Say you are busy, and it brings it up later. Anything it could not tell you waits in order until you are back. You talk to it the way you would talk to a colleague: ask where a session stands, or give it a job, and Atlas starts the work in a new Claude Code session, follows it and reports back.</p>
-        </div>
-        <div class="reveal">
-          <h3>Who it is for</h3>
-          <p>Developers and small teams who run three, four or five Claude Code sessions at once and lose track of which one is waiting on them. Atlas works with your own Claude account, and its brain runs on your computer, not on ours.</p>
-        </div>
-        <div class="reveal">
-          <h3>Why it exists</h3>
-          <p>We built Atlas for ourselves. Running sessions in parallel is fast until you have to remember which one asked you something twenty minutes ago. Atlas has one measure: it should leave you with less to keep in your head, never more.</p>
-        </div>
+      </div>
+      <div class="ax-facts mono">
+        <span><i></i>Mac, Windows, iPhone, Android</span>
+        <span><i></i>English and Turkish</span>
+        <span><i></i>Keeps no audio recordings</span>
       </div>
     </div>
   </section>
 
-  <section class="detail">
-    <div class="wrap section-grid">
-      <div class="section-head">
-        <span class="mono">Status</span>
-        <h2>What it does today, and what comes next.</h2>
+  <!-- 01 Listen: the dealt moment -->
+  <section class="ax-sec" id="listen">
+    <div class="wrap ax-split">
+      <div>
+        <span class="mono label">01 — Listen</span>
+        <h2>It speaks up only when it matters.</h2>
+        <p class="ax-lead">Atlas stays quiet while you work. When something is ready or needs your decision, it says your name once. Answer, and it tells you. Say “not now”, and it waits.</p>
       </div>
-      <div class="section-body">
-        <div class="now-next reveal">
-          <div>
-            <span class="status"><i></i>Works today</span>
-            <ul>
-              <li>Follows every Claude Code session on your computer and tells you which one needs you.</li>
-              <li>Runs the jobs you give it by voice in new Claude Code sessions and reports back.</li>
-              <li>With your permission, reads your Gmail and prepares drafts. It never sends; sending stays with you.</li>
-              <li>Keeps your reminders and your to-do list, and raises them at the right moment.</li>
-              <li>Atlas for Mac, and the Atlas phone app for Android to talk to it from your phone.</li>
-            </ul>
-          </div>
-          <div>
-            <span class="status dev"><i></i>Coming soon</span>
-            <ul>
-              <li>Atlas for iPhone and Windows.</li>
-              <li>A call in the app when you are away from your computer.</li>
-              <li>A company layer: teammates’ Atlases answer routine questions for each other, within rules the company sets.</li>
-              <li>Hearing its name on the device itself, before any speech leaves your computer.</li>
-            </ul>
-          </div>
+      <div class="ax-player" data-player data-total="18.8">
+        <div class="ax-player-top">
+          <button class="ax-play" type="button" data-play="Play the conversation" data-pause="Pause" data-again="Play it again">
+            <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13c0 .6.6.9 1.1.6l10.2-6.5a.7.7 0 0 0 0-1.2L9.1 4.9C8.6 4.6 8 4.9 8 5.5z"/></svg>
+            <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6.5" y="5" width="3.6" height="14" rx="1"/><rect x="13.9" y="5" width="3.6" height="14" rx="1"/></svg>
+          </button>
+          <span class="ax-play-label" aria-hidden="true">Play the conversation</span>
+          <span class="ax-time mono" aria-hidden="true">0:19</span>
         </div>
-        <p class="body reveal">What Atlas hears, what it keeps and what leaves your computer is set out in <a href="/atlas/privacy#listening">Listening and conversations</a> in the <a href="/atlas/privacy">privacy notice for Atlas</a>. In short: it keeps no audio recordings.</p>
+        <div class="ax-meter" aria-hidden="true"></div>
+        <div class="ax-progress" aria-hidden="true"><i></i></div>
+        <ol class="ax-lines" aria-label="Transcript">
+          <li data-src="../assets/audio/atlas-ornek-en-1.mp3" data-dur="0.76" data-gap="300"><span class="mono">Atlas</span><span>Sam?</span></li>
+          <li class="you" data-src="../assets/audio/atlas-ornek-en-2.mp3" data-dur="0.76" data-gap="700"><span class="mono">Sam</span><span>Yes?</span></li>
+          <li data-src="../assets/audio/atlas-ornek-en-3.mp3" data-dur="3.32" data-gap="600"><span class="mono">Atlas</span><span>The new website draft is ready. It’s on your screen.</span></li>
+          <li data-src="../assets/audio/atlas-ornek-en-4.mp3" data-dur="4.05" data-gap="500"><span class="mono">Atlas</span><span>And the supplier replied. I drafted an answer for you to send.</span></li>
+          <li class="you" data-src="../assets/audio/atlas-ornek-en-5.mp3" data-dur="4.13" data-gap="700"><span class="mono">Sam</span><span>Thanks. Compare their three quotes and tell me which is best.</span></li>
+          <li data-src="../assets/audio/atlas-ornek-en-6.mp3" data-dur="2.35" data-gap="600"><span class="mono">Atlas</span><span>On it. I’ll let you know when I’m done.</span></li>
+        </ol>
       </div>
+    </div>
+  </section>
+
+  <!-- 02 Your day -->
+  <section class="ax-sec">
+    <div class="wrap">
+      <span class="mono label">02 — Your day</span>
+      <h2>Talk to it like a colleague.</h2>
+      <ul class="ax-day">
+        <li><span class="mono">01</span><q>Where did we leave off?</q><p>Hear what happened while you were away, in order, in a minute.</p></li>
+        <li><span class="mono">02</span><q>Compare these three quotes.</q><p>It does the work on your computer and tells you when it’s done.</p></li>
+        <li><span class="mono">03</span><q>Anything important in my mail?</q><p>It reads your inbox and drafts the replies. Sending stays with you.</p></li>
+        <li><span class="mono">04</span><q>Call the clinic and move my appointment.</q><p>It makes the call for you, asks what’s needed and tells you the answer.</p></li>
+        <li><span class="mono">05</span><q>Remind me on Friday.</q><p>Say it once. It brings it up at the right moment.</p></li>
+        <li><span class="mono">06</span><q>Make me a screen for my orders.</q><p>It builds a window just for you and keeps it up to date.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 03 Everywhere -->
+  <section class="ax-sec">
+    <div class="wrap ax-split">
+      <div>
+        <span class="mono label">03 — Everywhere</span>
+        <h2>At your desk or on the move.</h2>
+        <p class="ax-lead">At your desk, Atlas speaks out loud. Away from it, Atlas calls you in the app on your phone. All your devices share one Atlas, and the one that hears you best answers.</p>
+        <div class="ax-devices">
+          <div><strong>Mac</strong><span class="mono">Desktop</span></div>
+          <div><strong>Windows</strong><span class="mono">Desktop</span></div>
+          <div><strong>iPhone</strong><span class="mono">Phone</span></div>
+          <div><strong>Android</strong><span class="mono">Phone</span></div>
+        </div>
+      </div>
+      <div class="ax-phone-stage">
+        <figure class="ax-phone">
+          <img src="../assets/img/atlas/atlas-phone-en.jpg" width="780" height="1688" loading="lazy"
+               alt="Atlas on a phone, in the middle of a conversation, with the microphone on.">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 Teams -->
+  <section class="ax-sec">
+    <div class="wrap ax-split">
+      <div>
+        <span class="mono label">04 — Teams</span>
+        <h2>In a team, everyone gets an Atlas.</h2>
+        <p class="ax-lead">Each person has their own. The Atlases know who does what, ask each other the routine questions and bring only real decisions to people. The company sets the rules.</p>
+      </div>
+      <div class="ax-org" role="img" aria-label="A company with a founder, two leads and four team members, each with their own Atlas. The Atlases pass questions to each other.">
+        <div class="row r1"><span class="n"><svg class="ax-mark" viewBox="0 0 41.102 32.21" aria-hidden="true"><path d="M41.102 0L41.102 32.21C36.172 32.17 32.182 28.16 32.182 23.22L32.182 8.99C32.182 4.05 36.172 0.04 41.102 0ZM32.182 16.091C32.182 24.978 24.978 32.182 16.091 32.182C7.204 32.182 0 24.978 0 16.091C0 7.204 7.204 0 16.091 0C24.978 0 32.182 7.204 32.182 16.091Z" fill="currentColor"/></svg>Founder</span></div>
+        <div class="link l2" aria-hidden="true"><b></b></div>
+        <div class="row r2"><span class="n">Sales</span><span class="n">Product</span></div>
+        <div class="link l4" aria-hidden="true"><b></b><b></b></div>
+        <div class="row r4"><span class="n">Sales rep</span><span class="n">Support</span><span class="n">Engineer</span><span class="n">Designer</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 Trust -->
+  <section class="ax-sec">
+    <div class="wrap">
+      <span class="mono label">05 — Trust</span>
+      <h2>You stay in charge.</h2>
+      <ul class="ax-trust">
+        <li><span class="mono">01</span><h3>Asks before it acts</h3><p>Sending, paying, deleting or publishing always waits for your yes.</p></li>
+        <li><span class="mono">02</span><h3>Keeps no recordings</h3><p>Atlas listens for its name and keeps no audio of your voice.</p></li>
+        <li><span class="mono">03</span><h3>You choose its reach</h3><p>You decide which accounts and tools it may use. Everything else stays off.</p></li>
+      </ul>
+      <p class="ax-more">What Atlas hears and keeps: <a href="/atlas/privacy#listening">the privacy notice for Atlas</a>.</p>
     </div>
   </section>
 
   <section class="detail" id="pricing">
     <div class="wrap section-grid">
       <div class="section-head">
-        <span class="mono">Pricing</span>
+        <span class="mono">06 — Pricing</span>
         <h2>Two plans, billed monthly.</h2>
       </div>
       <div class="section-body">
@@ -210,6 +260,7 @@
 </footer>
 
 <script src="../assets/atlas-pricing.js" defer></script>
+<script src="../assets/atlas-player.js" defer></script>
 <script src="../assets/site.js" defer></script>
 </body>
 </html>

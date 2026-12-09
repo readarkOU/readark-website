@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Atlas · readark</title>
-  <meta name="description" content="Atlas, readark'ın aynı anda birkaç Claude Code oturumu yürütenler için geliştirdiği sesli asistandır. Her oturumu takip eder, yalnızca biri size ihtiyaç duyduğunda konuşur ve sesle verdiğiniz işleri yürütür.">
+  <meta name="description" content="Atlas, işi yoğun insanlar ve küçük ekipler için sesli asistan. Ne istediğinizi söylersiniz; işi yapar, her şeyi takip eder ve size yalnızca gerçekten gerektiğinde adınızla seslenir.">
   <link rel="canonical" href="https://readark.eu/tr/products/atlas.html">
   <link rel="alternate" hreflang="en" href="https://readark.eu/products/atlas.html">
   <link rel="alternate" hreflang="tr" href="https://readark.eu/tr/products/atlas.html">
@@ -14,14 +14,16 @@
   <link rel="icon" type="image/png" sizes="192x192" href="../../assets/img/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../../assets/img/apple-touch-icon.png">
   <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="readark">
   <meta property="og:locale" content="tr_TR">
   <meta property="og:title" content="Atlas · readark">
-  <meta property="og:description" content="Claude Code için sesli asistan. Her oturumu takip eder, yalnızca biri size ihtiyaç duyduğunda konuşur ve sesle verdiğiniz işleri yürütür.">
+  <meta property="og:description" content="Söylemeniz yeter, gerisini Atlas halleder. İşi yapan ve yalnızca gerektiğinde seslenen sesli asistan.">
   <meta property="og:url" content="https://readark.eu/tr/products/atlas.html">
-  <meta property="og:image" content="https://readark.eu/assets/img/og.png">
+  <meta property="og:image" content="https://readark.eu/assets/img/atlas/atlas-mac-tr.jpg">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" as="image" href="../../assets/img/atlas/atlas-mac-tr.jpg">
   <link rel="stylesheet" href="../../assets/style.css">
 </head>
 <body>
@@ -45,96 +47,144 @@
 </header>
 
 <main>
-  <section class="page-hero">
+  <!-- Açılış: Atlas ne, kimin için, uygulamanın kendisi -->
+  <section class="ax-hero">
     <div class="wrap">
       <div class="crumb mono"><a href="../index.html#products">Ürünler</a><span>/</span><span>Atlas</span></div>
-      <h1>Atlas</h1>
-      <span class="status"><i></i>Erken erişim</span>
-      <p class="lede">Claude Code için sesli asistan. Oturumlarınızı takip eder, yalnızca biri size ihtiyaç duyduğunda konuşur.</p>
-      <div class="page-actions">
-        <a class="btn btn-solid" href="#pricing">Planları gör
-          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg>
-        </a>
-        <a class="btn btn-ghost" href="/atlas/?lang=tr">Atlas’ı indir</a>
+      <div data-enter>
+        <p class="ax-eyebrow mono"><svg class="ax-mark" viewBox="0 0 41.102 32.21" aria-hidden="true"><path d="M41.102 0L41.102 32.21C36.172 32.17 32.182 28.16 32.182 23.22L32.182 8.99C32.182 4.05 36.172 0.04 41.102 0ZM32.182 16.091C32.182 24.978 24.978 32.182 16.091 32.182C7.204 32.182 0 24.978 0 16.091C0 7.204 7.204 0 16.091 0C24.978 0 32.182 7.204 32.182 16.091Z" fill="currentColor"/></svg><span translate="no">Atlas</span> · Sesli asistan</p>
+        <h1>Söylemeniz yeter. <span class="thin">Gerisini Atlas halleder.</span></h1>
       </div>
-    </div>
-  </section>
-
-  <section class="wrap">
-    <div class="facts reveal">
-      <div><span class="mono">Kategori</span><strong>Geliştirici araçları</strong></div>
-      <div><span class="mono">Birlikte çalıştığı</span><strong>Claude Code</strong></div>
-      <div><span class="mono">Çalıştığı yer</span><strong>Mac, ayrıca Android telefon uygulaması</strong></div>
-      <div><span class="mono">Diller</span><strong>Türkçe, İngilizce</strong></div>
-    </div>
-  </section>
-
-  <section class="detail">
-    <div class="wrap section-grid">
-      <div class="section-head">
-        <span class="mono">Özet</span>
-        <h2>Bir oturum size ihtiyaç duyana kadar sessiz.</h2>
+      <div class="ax-hero-sub" data-enter style="--d: 0.12s">
+        <p>Atlas, işi yoğun insanlar ve küçük ekipler için sesli asistan. Ne istediğinizi söylersiniz; işi yapar, her şeyi takip eder ve size yalnızca gerçekten gerektiğinde adınızla seslenir.</p>
+        <div class="page-actions">
+          <a class="btn btn-solid" href="#listen">Atlas’ı dinleyin
+            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5 3.2v9.6c0 .4.4.6.7.4l7.4-4.8a.5.5 0 0 0 0-.8L5.7 2.8c-.3-.2-.7 0-.7.4z"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#pricing">Planları gör</a>
+        </div>
       </div>
-      <div class="section-body">
-        <figure class="exchange reveal" aria-label="Atlas’ın nasıl seslendiğine bir örnek">
-          <p><span class="mono">Atlas</span><span>“Deniz?”</span></p>
-          <p class="you"><span class="mono">Siz</span><span>“Efendim?”</span></p>
-          <p><span class="mono">Atlas</span><span>“Fatura oturumu bitti. Testleri geçiyor.”</span></p>
-          <p><span class="mono">Atlas</span><span>“Taşıma oturumu kararını bekliyor.”</span></p>
+      <div class="ax-stage" data-enter style="--d: 0.28s">
+        <figure class="ax-window">
+          <div class="ax-window-bar" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span>Atlas</span></div>
+          <img src="../../assets/img/atlas/atlas-mac-tr.jpg" width="2000" height="1281" fetchpriority="high"
+               alt="Mac’te Atlas penceresi: Atlas, Elif’e site taslağının hazır olduğunu ve tedarikçiye cevabın taslak olarak yazıldığını söylemiş. Altta anlatılmayı bekleyen iki konu ve Atlas’ın yürüttüğü işler var.">
         </figure>
-        <div class="reveal">
-          <h3>Ne yapar</h3>
-          <p>Atlas bilgisayarınızdaki her Claude Code oturumunu takip eder: hangisi bitti, hangisi karar bekliyor, hangisi takıldı. Size bir iş düştüğünde adınızı bir kez söyler. Cevap verirseniz ne olduğunu anlatır. Müsait olmadığınızı söylerseniz sonra hatırlatır. Size ulaşamadığı konular siz dönene kadar sırayla bekler. Onunla bir iş arkadaşıyla konuşur gibi konuşursunuz: bir oturumun ne durumda olduğunu sorarsınız ya da bir iş verirsiniz; Atlas işi yeni bir Claude Code oturumunda başlatır, takip eder ve size döner.</p>
-        </div>
-        <div class="reveal">
-          <h3>Kimin için</h3>
-          <p>Aynı anda üç, dört ya da beş Claude Code oturumu yürüten ve hangisinin kendisini beklediğini takip edemeyen geliştiriciler ve küçük ekipler için. Atlas sizin Claude hesabınızla çalışır; beyni bizim sunucumuzda değil, sizin bilgisayarınızda çalışır.</p>
-        </div>
-        <div class="reveal">
-          <h3>Neden var</h3>
-          <p>Atlas’ı önce kendimiz için yaptık. Paralel oturumlar hızlıdır, ta ki yirmi dakika önce hangisinin size bir şey sorduğunu hatırlamanız gerekene kadar. Atlas’ın tek ölçütü var: aklınızda tutmanız gerekeni azaltmak, asla artırmamak.</p>
-        </div>
+      </div>
+      <div class="ax-facts mono">
+        <span><i></i>Mac, Windows, iPhone, Android</span>
+        <span><i></i>Türkçe ve İngilizce</span>
+        <span><i></i>Ses kaydı saklamaz</span>
       </div>
     </div>
   </section>
 
-  <section class="detail">
-    <div class="wrap section-grid">
-      <div class="section-head">
-        <span class="mono">Durum</span>
-        <h2>Bugün ne yapıyor, sırada ne var.</h2>
+  <!-- 01 Dinle: sayfanın anı -->
+  <section class="ax-sec" id="listen">
+    <div class="wrap ax-split">
+      <div>
+        <span class="mono label">01 — Dinleyin</span>
+        <h2>Yalnızca gerektiğinde konuşur.</h2>
+        <p class="ax-lead">Siz çalışırken Atlas sessiz kalır. Bir iş bittiğinde ya da kararınız gerektiğinde adınızla bir kez seslenir. Cevap verirseniz anlatır. “Şimdi olmaz” derseniz bekler.</p>
       </div>
-      <div class="section-body">
-        <div class="now-next reveal">
-          <div>
-            <span class="status"><i></i>Bugün çalışıyor</span>
-            <ul>
-              <li>Bilgisayarınızdaki her Claude Code oturumunu takip eder ve hangisinin size ihtiyaç duyduğunu söyler.</li>
-              <li>Sesle verdiğiniz işleri yeni Claude Code oturumlarında yürütür ve size döner.</li>
-              <li>İzin verirseniz Gmail’inizi okur ve taslak hazırlar. Asla göndermez; göndermek sizde kalır.</li>
-              <li>Hatırlatmalarınızı ve yapılacaklar listenizi tutar, doğru anda gündeme getirir.</li>
-              <li>Mac için Atlas ve telefondan konuşmak için Android’de Atlas telefon uygulaması.</li>
-            </ul>
-          </div>
-          <div>
-            <span class="status dev"><i></i>Yakında</span>
-            <ul>
-              <li>iPhone ve Windows için Atlas.</li>
-              <li>Bilgisayarınızdan uzaktayken uygulama içinden arama.</li>
-              <li>Şirket katmanı: ekip arkadaşlarının Atlas’ları sıradan soruları birbirine, şirketin koyduğu kurallar içinde cevaplar.</li>
-              <li>Adını cihazın kendisinde duyması; hiçbir söz bilgisayarınızdan çıkmadan önce.</li>
-            </ul>
-          </div>
+      <div class="ax-player" data-player data-total="19.5">
+        <div class="ax-player-top">
+          <button class="ax-play" type="button" data-play="Konuşmayı dinle" data-pause="Duraklat" data-again="Yeniden dinle">
+            <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13c0 .6.6.9 1.1.6l10.2-6.5a.7.7 0 0 0 0-1.2L9.1 4.9C8.6 4.6 8 4.9 8 5.5z"/></svg>
+            <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6.5" y="5" width="3.6" height="14" rx="1"/><rect x="13.9" y="5" width="3.6" height="14" rx="1"/></svg>
+          </button>
+          <span class="ax-play-label" aria-hidden="true">Konuşmayı dinle</span>
+          <span class="ax-time mono" aria-hidden="true">0:20</span>
         </div>
-        <p class="body reveal">Atlas’ın neyi duyduğu, neyi sakladığı ve neyin bilgisayarınızdan dışarı çıktığı, <a href="/atlas/privacy?lang=tr">Atlas gizlilik bildiriminin</a> <a href="/atlas/privacy?lang=tr#listening">Dinleme ve konuşmalar</a> bölümünde açıklanır. Kısacası: ses kaydı tutmaz.</p>
+        <div class="ax-meter" aria-hidden="true"></div>
+        <div class="ax-progress" aria-hidden="true"><i></i></div>
+        <ol class="ax-lines" aria-label="Konuşmanın metni">
+          <li data-src="../../assets/audio/atlas-ornek-tr-1.mp3" data-dur="0.68" data-gap="300"><span class="mono">Atlas</span><span>Elif?</span></li>
+          <li class="you" data-src="../../assets/audio/atlas-ornek-tr-2.mp3" data-dur="0.91" data-gap="700"><span class="mono">Elif</span><span>Efendim?</span></li>
+          <li data-src="../../assets/audio/atlas-ornek-tr-3.mp3" data-dur="3.0" data-gap="600"><span class="mono">Atlas</span><span>Yeni site taslağı hazır. Ekranına koydum.</span></li>
+          <li data-src="../../assets/audio/atlas-ornek-tr-4.mp3" data-dur="5.07" data-gap="500"><span class="mono">Atlas</span><span>Tedarikçi de cevap yazdı. Cevabı taslak olarak hazırladım, göndermek sende.</span></li>
+          <li class="you" data-src="../../assets/audio/atlas-ornek-tr-5.mp3" data-dur="4.13" data-gap="700"><span class="mono">Elif</span><span>Tamam. Üç teklifi karşılaştır, hangisi iyi söyle.</span></li>
+          <li data-src="../../assets/audio/atlas-ornek-tr-6.mp3" data-dur="2.35" data-gap="600"><span class="mono">Atlas</span><span>Başlıyorum. Bitince haber veririm.</span></li>
+        </ol>
       </div>
+    </div>
+  </section>
+
+  <!-- 02 Gününüz -->
+  <section class="ax-sec">
+    <div class="wrap">
+      <span class="mono label">02 — Gününüz</span>
+      <h2>Bir iş arkadaşınıza söyler gibi.</h2>
+      <ul class="ax-day">
+        <li><span class="mono">01</span><q>En son nerede kalmıştık?</q><p>Siz yokken olanları sırayla, bir dakikada anlatır.</p></li>
+        <li><span class="mono">02</span><q>Şu üç teklifi karşılaştır.</q><p>İşi bilgisayarınızda yapar, bitince haber verir.</p></li>
+        <li><span class="mono">03</span><q>Önemli bir mail var mı?</q><p>Gelen kutunuzu okur, cevapları taslak olarak hazırlar. Göndermek sizde.</p></li>
+        <li><span class="mono">04</span><q>Kliniği ara, randevumu ertele.</q><p>Sizin yerinize arar, gerekeni sorar ve sonucu söyler.</p></li>
+        <li><span class="mono">05</span><q>Cuma günü hatırlat.</q><p>Bir kez söylersiniz, doğru anda hatırlatır.</p></li>
+        <li><span class="mono">06</span><q>Siparişlerim için bir ekran yap.</q><p>Size özel bir pencere kurar ve güncel tutar.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 03 Her yerde -->
+  <section class="ax-sec">
+    <div class="wrap ax-split">
+      <div>
+        <span class="mono label">03 — Her yerde</span>
+        <h2>Masanızda da, yolda da.</h2>
+        <p class="ax-lead">Masanızdayken Atlas sesli konuşur. Uzaktayken telefonunuzdaki uygulamadan sizi arar. Bütün cihazlarınız tek bir Atlas’a bağlıdır; sizi en iyi duyan cevap verir.</p>
+        <div class="ax-devices">
+          <div><strong>Mac</strong><span class="mono">Masaüstü</span></div>
+          <div><strong>Windows</strong><span class="mono">Masaüstü</span></div>
+          <div><strong>iPhone</strong><span class="mono">Telefon</span></div>
+          <div><strong>Android</strong><span class="mono">Telefon</span></div>
+        </div>
+      </div>
+      <div class="ax-phone-stage">
+        <figure class="ax-phone">
+          <img src="../../assets/img/atlas/atlas-phone-tr.jpg" width="780" height="1688" loading="lazy"
+               alt="Telefonda Atlas, konuşmanın ortasında, mikrofon açık.">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 Ekipler -->
+  <section class="ax-sec">
+    <div class="wrap ax-split">
+      <div>
+        <span class="mono label">04 — Ekipler</span>
+        <h2>Ekipte herkesin bir Atlas’ı olur.</h2>
+        <p class="ax-lead">Her çalışanın kendi Atlas’ı vardır. Atlas’lar kimin ne yaptığını bilir, sıradan soruları birbirine sorar ve insanlara yalnızca gerçek kararları getirir. Kuralları şirket koyar.</p>
+      </div>
+      <div class="ax-org" role="img" aria-label="Bir kurucu, iki yönetici ve dört çalışandan oluşan bir şirket; herkesin kendi Atlas’ı var ve Atlas’lar soruları birbirine iletiyor.">
+        <div class="row r1"><span class="n"><svg class="ax-mark" viewBox="0 0 41.102 32.21" aria-hidden="true"><path d="M41.102 0L41.102 32.21C36.172 32.17 32.182 28.16 32.182 23.22L32.182 8.99C32.182 4.05 36.172 0.04 41.102 0ZM32.182 16.091C32.182 24.978 24.978 32.182 16.091 32.182C7.204 32.182 0 24.978 0 16.091C0 7.204 7.204 0 16.091 0C24.978 0 32.182 7.204 32.182 16.091Z" fill="currentColor"/></svg>Kurucu</span></div>
+        <div class="link l2" aria-hidden="true"><b></b></div>
+        <div class="row r2"><span class="n">Satış</span><span class="n">Ürün</span></div>
+        <div class="link l4" aria-hidden="true"><b></b><b></b></div>
+        <div class="row r4"><span class="n">Temsilci</span><span class="n">Destek</span><span class="n">Mühendis</span><span class="n">Tasarımcı</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 Güven -->
+  <section class="ax-sec">
+    <div class="wrap">
+      <span class="mono label">05 — Güven</span>
+      <h2>Kontrol sizde.</h2>
+      <ul class="ax-trust">
+        <li><span class="mono">01</span><h3>Yapmadan önce sorar</h3><p>Göndermek, ödemek, silmek ya da yayınlamak her zaman onayınızı bekler.</p></li>
+        <li><span class="mono">02</span><h3>Ses kaydı tutmaz</h3><p>Atlas adını duymak için dinler, sesinizin kaydını saklamaz.</p></li>
+        <li><span class="mono">03</span><h3>Erişimi siz seçersiniz</h3><p>Hangi hesaplara ve araçlara erişeceğine siz karar verirsiniz. Gerisi kapalı kalır.</p></li>
+      </ul>
+      <p class="ax-more">Atlas neyi duyar, neyi saklar: <a href="/atlas/privacy?lang=tr#listening">Atlas gizlilik bildirimi</a>.</p>
     </div>
   </section>
 
   <section class="detail" id="pricing">
     <div class="wrap section-grid">
       <div class="section-head">
-        <span class="mono">Fiyat</span>
+        <span class="mono">06 — Fiyat</span>
         <h2>İki plan, aylık abonelik.</h2>
       </div>
       <div class="section-body">
@@ -211,6 +261,7 @@
 </footer>
 
 <script src="../../assets/atlas-pricing.js" defer></script>
+<script src="../../assets/atlas-player.js" defer></script>
 <script src="../../assets/site.js" defer></script>
 </body>
 </html>
