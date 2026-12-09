@@ -8,7 +8,7 @@ products/annealx.html       Product summary → links to the AnnealX product sit
 products/battery-sentinel.html
 products/juckbox.html
 products/atlas.html         Atlas: hero with the app window, a playable sample conversation, the day, devices, teams, trust, pricing (Individual, Business) → /atlas/ signup and Paddle checkout
-assets/atlas-player.js      Atlas page: plays the sample conversation (assets/audio/atlas-ornek-*.mp3, fictional, Atlas voice) line by line
+assets/atlas-player.js      Atlas page: plays the sample conversation (assets/audio/atlas-ornek-*.m4a, fictional, Atlas voice) line by line
 assets/img/atlas/           Atlas app screenshots (Mac window, phone), taken with sample data only
 privacy.html
 tr/                         Turkish copies of the pages above (same names). Each page has an EN/TR switch in the nav and hreflang links
