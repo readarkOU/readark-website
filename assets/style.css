@@ -355,6 +355,44 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .pager { display: flex; justify-content: space-between; gap: 24px; padding: 28px 0; border-top: 1px solid var(--line); color: var(--fg-3); font-size: 14px; }
 .pager a:hover { color: var(--fg); }
 
+/* ---------- Atlas page: spoken exchange, today / coming soon, plans ---------- */
+.page-hero .page-actions { margin-top: 40px; display: flex; gap: 12px; flex-wrap: wrap; }
+.btn:active { transform: translateY(1px); }
+
+.exchange { margin: 0; border: 1px solid var(--line); padding: 28px; display: grid; gap: 14px; }
+.exchange p { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 16px; align-items: baseline; color: var(--fg); }
+.exchange p.you { color: var(--fg-2); }
+.exchange .mono { color: var(--fg-3); }
+
+.now-next { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.now-next > div { background: var(--black); padding: 28px; }
+.now-next ul { margin-top: 20px; }
+.now-next li { padding: 14px 0; border-top: 1px solid var(--line); color: var(--fg-2); font-size: 15px; }
+
+.plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.plan { background: var(--black); padding: 32px 28px; display: flex; flex-direction: column; gap: 24px; min-width: 0; }
+.plan h3 { font-size: 24px; font-weight: 600; letter-spacing: -0.02em; }
+.plan .for { color: var(--fg-2); font-size: 15px; margin-top: 8px; max-width: 40ch; }
+.plan-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; padding: 20px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.plan-price strong { font-size: clamp(32px, 3.4vw, 44px); font-weight: 500; letter-spacing: -0.03em; line-height: 1; font-variant-numeric: tabular-nums; }
+.plan-price .unit { color: var(--fg-3); font-size: 14px; }
+.plan:not(.has-price) .plan-price strong { font-size: 22px; letter-spacing: -0.01em; color: var(--fg-2); }
+.plan:not(.has-price) .plan-price .unit { display: none; }
+.plan ul li { position: relative; padding-left: 18px; color: var(--fg-2); font-size: 15px; }
+.plan ul li + li { margin-top: 10px; }
+.plan ul li::before { content: ""; position: absolute; left: 0; top: 0.75em; width: 8px; height: 1px; background: var(--fg-3); }
+.plan .btn { margin-top: auto; align-self: flex-start; }
+.plans-note { color: var(--fg-3); font-size: 14px; max-width: 62ch; }
+.plans-note a, .detail .section-body p a { border-bottom: 1px solid var(--line-2); transition: border-color 0.2s; }
+.plans-note a:hover, .detail .section-body p a:hover { border-bottom-color: var(--fg); }
+#pricing { scroll-margin-top: var(--nav-h); }
+@media (max-width: 760px) {
+  .now-next, .plans { grid-template-columns: 1fr; }
+  .plan .btn { align-self: stretch; justify-content: center; }
+  .exchange { padding: 22px 20px; }
+  .exchange p { grid-template-columns: 1fr; gap: 4px; }
+}
+
 /* ---------- Legal / long-form ---------- */
 .prose { max-width: 72ch; color: var(--fg-2); }
 .prose h2 { font-size: 22px; font-weight: 600; letter-spacing: -0.01em; color: var(--fg); margin: 40px 0 12px; }
