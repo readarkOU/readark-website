@@ -19,6 +19,8 @@ REF="${1:-HEAD}"
 cd "$(dirname "$0")/.."
 
 commit=$(git rev-parse --short "$REF")
+# Language consistency (Ömer, 10 Dec 2026): every page 100% in the selected language; a failing check stops the deploy.
+python3 scripts/check_languages.py --ref "$REF" || { echo "deploy stopped: language check failed" >&2; exit 1; }
 if ! git diff --quiet || ! git diff --cached --quiet; then
   echo "Note: uncommitted changes are not shipped (git archive reads the commit)." >&2
 fi

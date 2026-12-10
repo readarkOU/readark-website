@@ -1,0 +1,29 @@
+{
+ "_": "written by scripts/check_languages.py --record: page -> [English text digest, Turkish text digest]. Do not edit by hand.",
+ "pages": {
+  "index.html": [
+   "b3c15c23c20039f7",
+   "7314fa3234f2ea13"
+  ],
+  "privacy.html": [
+   "d825f134b07a20b4",
+   "5d3a87cbaf7b7188"
+  ],
+  "products/annealx.html": [
+   "3a19cb0079edf382",
+   "cfdd34dcdb585658"
+  ],
+  "products/atlas.html": [
+   "8b62f9fb38ed8e4d",
+   "bd6ac5e274fc5a98"
+  ],
+  "products/battery-sentinel.html": [
+   "1dc01ed8a847ed0c",
+   "6c3e6b74784d82be"
+  ],
+  "products/juckbox.html": [
+   "4b9dd4ccee8a9327",
+   "209c2d94b69e7f13"
+  ]
+ }
+}

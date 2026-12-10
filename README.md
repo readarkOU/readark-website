@@ -35,7 +35,8 @@ Company details (legal name Karaokur OÜ, registry code, address, LinkedIn links
 
 ## Editing content
 
-- Every page exists twice: English at the root, Turkish under `tr/`. Change both.
+- Every page exists twice: English at the root, Turkish under `tr/`. Change both. Whichever language is selected, the page is 100% in that language, not a single word in another (Ömer, 10 Dec 2026).
+- `scripts/check_languages.py` enforces it and `scripts/deploy.sh` stops when it fails: missing copy, English words on a Turkish page or Turkish on an English one, or an English page whose text changed while its Turkish copy did not. After updating both, run `python3 scripts/check_languages.py --record` and commit `scripts/language-sync.json`.
 - Product one-liners live in `index.html` under `#products`; longer summaries in each `products/*.html`.
 - Section copy is plain HTML; the left column heading and the right column body are independent.
 - Keep to black and white. Greys are `rgba(255,255,255,α)` tokens at the top of `style.css`.
