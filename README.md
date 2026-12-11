@@ -7,7 +7,7 @@ index.html                  Home: who we are, what we work on, principles, produ
 products/annealx.html       Product summary → links to the AnnealX product site
 products/battery-sentinel.html
 products/juckbox.html
-products/atlas.html         Atlas: hero with the app window, a playable sample conversation, the day, devices, teams, trust, pricing (Individual, Business) → atlas.readark.eu signup and Paddle checkout
+products/atlas.html         Atlas (served at atlas.readark.eu/, TR copy at atlas.readark.eu/tr/; readark.eu/products/atlas.html redirects there; links are root-relative /assets/ and absolute readark.eu): hero with the app window, a playable sample conversation, the day, devices, teams, trust, pricing (Individual, Business) → atlas.readark.eu signup and Paddle checkout
 assets/atlas-player.js      Atlas page: plays the sample conversation (assets/audio/atlas-ornek-*.m4a, fictional, Atlas voice) line by line
 assets/img/atlas/           Atlas app screenshots (Mac window, phone), taken with sample data only
 privacy.html
