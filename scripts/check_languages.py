@@ -17,7 +17,7 @@ Checks, per page pair:
      did not. If the Turkish really needs no change (e.g. an English typo fix), confirm with --record.
      Record: scripts/language-sync.json (not shipped: scripts/ is export-ignored).
 Unlisted pages that exist in one language only (signature/, annealx/7j7aux/) are skipped.
-The Atlas licensing pages (/atlas/) are checked in the Atlas repo (tools/site_dil_denetim.py, run by its deploy).
+The Atlas licensing pages (atlas.readark.eu) are checked in the Atlas repo (tools/site_dil_denetim.py, run by its deploy).
 """
 import argparse
 import hashlib

@@ -7,7 +7,7 @@ index.html                  Home: who we are, what we work on, principles, produ
 products/annealx.html       Product summary → links to the AnnealX product site
 products/battery-sentinel.html
 products/juckbox.html
-products/atlas.html         Atlas: hero with the app window, a playable sample conversation, the day, devices, teams, trust, pricing (Individual, Business) → /atlas/ signup and Paddle checkout
+products/atlas.html         Atlas: hero with the app window, a playable sample conversation, the day, devices, teams, trust, pricing (Individual, Business) → atlas.readark.eu signup and Paddle checkout
 assets/atlas-player.js      Atlas page: plays the sample conversation (assets/audio/atlas-ornek-*.m4a, fictional, Atlas voice) line by line
 assets/img/atlas/           Atlas app screenshots (Mac window, phone), taken with sample data only
 privacy.html
@@ -18,7 +18,7 @@ logo/readark-logo-transparent-white.png  Same canvas and placement, white wordma
 logo/readark-logo-transparent-black.png  Same canvas and placement, black wordmark on a transparent background (for white pages such as invoices)
 assets/atlas-pricing.js     Atlas prices for the pricing section of both language versions. The one place to set them; null shows "Price coming soon"
 assets/style.css            All styling. Palette is black + white only.
-assets/site.js              Language (switch sets cookie atlas_lang=en|tr, shared with /atlas/; until it is set, a browser whose first language is Turkish is sent from English pages to Turkish ones, never TR→EN), nav state, mobile menu, scroll reveal
+assets/site.js              Language (switch sets cookie atlas_lang=en|tr, shared with atlas.readark.eu via Domain=readark.eu; until it is set, a browser whose first language is Turkish is sent from English pages to Turkish ones, never TR→EN), nav state, mobile menu, scroll reveal
 assets/img/                 Wordmarks (readark-white/black.png), logo mark (mark-white.png), favicon set (favicon-16/32, icon-192/512, apple-touch-icon), OG image (og.png, 1200×630 for LinkedIn), founder portraits, profile-1024.png (mail profile photo), mail-logo-tile.png (wordmark on a white rounded tile, used by the mail signature so it stays visible in dark mode)
 ```
 
@@ -47,7 +47,7 @@ Company details (legal name Karaokur OÜ, registry code, address, LinkedIn links
 
 - `/opt/readark` on the server: `docker-compose.yml` + `nginx.conf` (copies of `deploy/`), and `www/site/` with the files. Own compose project `readark`, container `readark-site`, own network `readark_default`, no published ports.
 - `www/download/` next to `www/site/` holds the Atlas app downloads and update manifests (served at `/download/`). They are published from the Atlas repo, not from here; the site deploy never touches that folder.
-- `/voice/` and `/atlas/` are proxied to the Atlas voice and licensing containers on `readark_default` (see `deploy/nginx.conf`). Both are resolved per request, so the site still starts when they are down.
+- `/voice/` is proxied, and `/atlas/api/` (old address, installed apps and Paddle) is proxied to the Atlas voice and licensing containers on `readark_default` (see `deploy/nginx.conf`). Both are resolved per request, so the site still starts when they are down.
 - JuckBox's Caddy container (owner of ports 80/443) is joined to `readark_default` and has a `readark.eu` block in `/opt/juckbox/Caddyfile`, plus the network in `/opt/juckbox/docker-compose.deploy.yml`. That is the only shared touch point; TLS comes from Caddy automatically.
 - Ship a new version with `bash scripts/deploy.sh` (ships HEAD; pass a ref to ship something else). It uses `git archive`, so `.gitattributes` decides what goes: the signature page, its assets, README and deploy files stay out.
 - DNS: `readark.eu` and `www.readark.eu` A records point at the VPS (Hostinger DNS, which also holds the Google Workspace MX records).

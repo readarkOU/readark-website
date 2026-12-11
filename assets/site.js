@@ -1,7 +1,7 @@
 /* readark — shared behaviour: language, nav state, mobile menu, scroll reveal */
 (function () {
   /* Language: the EN/TR switch (a.lang) stores the choice in atlas_lang, the same cookie
-     the Atlas pages under /atlas/ read. Without that cookie, a browser whose first language
+     the Atlas pages on atlas.readark.eu read (so it is written for the whole readark.eu domain). Without that cookie, a browser whose first language
      is Turkish is sent from an English page to its Turkish copy; never the other way. */
   var sw = document.querySelector("a.lang[hreflang]");
   if (sw) {
@@ -16,7 +16,10 @@
     }
     sw.addEventListener("click", function () {
       try {
-        document.cookie = "atlas_lang=" + sw.hreflang + "; Path=/; Max-Age=31536000; SameSite=Lax" +
+        var dom = /(^|\.)readark\.eu$/.test(location.hostname) ? "; Domain=readark.eu" : "";
+        /* the older host-only cookie (before atlas.readark.eu) would shadow the shared one: drop it */
+        if (dom) document.cookie = "atlas_lang=; Path=/; Max-Age=0";
+        document.cookie = "atlas_lang=" + sw.hreflang + "; Path=/; Max-Age=31536000; SameSite=Lax" + dom +
           (location.protocol === "https:" ? "; Secure" : "");
       } catch (e) {}
       if (location.hash) sw.href = sw.href.split("#")[0] + location.hash;
