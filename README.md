@@ -7,7 +7,7 @@ index.html                  Home: who we are, what we work on, principles, produ
 products/annealx.html       Product summary → links to the AnnealX product site
 products/battery-sentinel.html
 products/juckbox.html
-products/atlas.html         Atlas (served at atlas.readark.eu/, TR copy at atlas.readark.eu/tr/; readark.eu/products/atlas.html redirects there; links are root-relative /assets/ and absolute readark.eu): hero with the app window, a playable sample conversation, the day, devices, teams, trust, pricing (Individual, Business) → atlas.readark.eu signup and Paddle checkout
+products/atlas.html         Atlas (served at atlas.readark.eu/, TR copy at atlas.readark.eu/tr/; readark.eu/products/atlas.html redirects there; links are root-relative /assets/ and absolute readark.eu): hero with the app window, a playable sample conversation, the day, devices, teams, trust, pricing (Individual, Business, each with the Atlas voice and the ElevenLabs voice; prices excl. VAT written in the page, both languages, and must match `PLANS` in the Atlas licensing service, `lisans_sunucu/hizmet.py`) → atlas.readark.eu signup and Paddle checkout
 assets/atlas-player.js      Atlas page: plays the sample conversation (assets/audio/atlas-ornek-*.m4a, fictional, Atlas voice) line by line
 assets/img/atlas/           Atlas app screenshots (Mac window, phone), taken with sample data only
 privacy.html
@@ -16,7 +16,6 @@ signature/index.html         Gmail signatures for both founders, with a Copy but
 logo/readark-logo.png       Hosted logo for anything that wants a logo URL (invoices, directories): white wordmark on a black rounded tile, 2160×576
 logo/readark-logo-transparent-white.png  Same canvas and placement, white wordmark on a transparent background
 logo/readark-logo-transparent-black.png  Same canvas and placement, black wordmark on a transparent background (for white pages such as invoices)
-assets/atlas-pricing.js     Atlas prices for the pricing section of both language versions. The one place to set them; null shows "Price coming soon"
 assets/style.css            All styling. Palette is black + white only.
 assets/site.js              Language (switch sets cookie atlas_lang=en|tr, shared with atlas.readark.eu via Domain=readark.eu; until it is set, a browser whose first language is Turkish is sent from English pages to Turkish ones, never TR→EN), nav state, mobile menu, scroll reveal
 assets/img/                 Wordmarks (readark-white/black.png), logo mark (mark-white.png), favicon set (favicon-16/32, icon-192/512, apple-touch-icon), OG image (og.png, 1200×630 for LinkedIn), founder portraits, profile-1024.png (mail profile photo), mail-logo-tile.png (wordmark on a white rounded tile, used by the mail signature so it stays visible in dark mode)
@@ -30,7 +29,6 @@ Company details (legal name Karaokur OÜ, registry code, address, LinkedIn links
 |---|---|---|
 | `https://annealx.readark.eu` | index.html contact, products/annealx.html | Final AnnealX product URL once readark.eu is switched to this site |
 | Battery Sentinel / JuckBox CTAs | product pages | Point at their product sites when they exist |
-| Atlas prices (`null` = "Price coming soon") | `assets/atlas-pricing.js` | Monthly amounts for `individual` and `business`; set the same price in Paddle (Atlas licensing service, `PADDLE_PRICE_SEAT`) |
 
 
 ## Editing content

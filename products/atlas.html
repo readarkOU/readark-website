@@ -200,7 +200,7 @@
     <div class="wrap section-grid">
       <div class="section-head">
         <span class="mono">06 — Pricing</span>
-        <h2>Two plans, billed monthly.</h2>
+        <h2>Two plans, two voices.</h2>
       </div>
       <div class="section-body">
         <div class="plans reveal">
@@ -209,11 +209,14 @@
               <h3>Individual</h3>
               <p class="for">For one person running Claude Code on their own computer.</p>
             </div>
-            <p class="plan-price"><strong data-price="individual">Price coming soon</strong><span class="unit">per month</span></p>
+            <dl class="plan-prices">
+              <div class="pp"><dt>Atlas voice</dt><dd><strong>€12</strong><span class="unit">per month</span><span class="pp-note">14-day free trial</span></dd></div>
+              <div class="pp"><dt>ElevenLabs voice</dt><dd><strong>€199</strong><span class="unit">per month</span><span class="pp-note">60,000 ElevenLabs credits a day · no trial</span></dd></div>
+            </dl>
             <ul>
               <li>Atlas for Mac and the Atlas phone app</li>
               <li>Works with your own Claude account</li>
-              <li>Monthly subscription</li>
+              <li>Monthly subscription, cancel at any time</li>
             </ul>
             <!-- Individual sign-up stays closed until payments open (Ömer, 9 Dec 2026 23:02). To reopen: <a class="btn btn-solid" href="/signup?plan=individual&amp;lang=en">Start the individual plan</a> -->
             <span class="btn btn-ghost is-soon" aria-disabled="true">Individual plan coming soon</span>
@@ -223,16 +226,21 @@
               <h3>Business</h3>
               <p class="for">For teams. One seat per person, one bill for the company.</p>
             </div>
-            <p class="plan-price"><strong data-price="business">Price coming soon</strong><span class="unit">per seat, per month</span></p>
+            <dl class="plan-prices">
+              <div class="pp"><dt>Atlas voice</dt><dd><strong>€25</strong><span class="unit">per seat, per month</span><span class="pp-note">€20 a month billed yearly (€240) · 14-day free trial</span></dd></div>
+              <div class="pp"><dt>ElevenLabs voice</dt><dd><strong>€249</strong><span class="unit">per seat, per month</span><span class="pp-note">€229 a month billed yearly (€2,748) · 60,000 ElevenLabs credits per seat a day · no trial</span></dd></div>
+            </dl>
             <ul>
               <li>Everything in the individual plan, for each seat</li>
               <li>Company registration and verification</li>
               <li>An admin approves who joins</li>
               <li>Change the number of seats at any time; the difference is prorated</li>
+              <li>Billed monthly or yearly</li>
             </ul>
             <a class="btn btn-ghost" href="/signup?plan=business&amp;lang=en">Register your company</a>
           </div>
         </div>
+        <p class="plans-note reveal">Prices exclude VAT. Each plan comes in two voices. The Atlas voice is our own voice engine and does not use ElevenLabs; these plans start with a 14-day free trial. The ElevenLabs voice plans speak with ElevenLabs voices within a daily credit allowance and have no free trial.</p>
         <p class="plans-note reveal">Billing runs through Paddle. Already registered? <a href="/login?lang=en">Sign in</a> to manage your subscription.</p>
       </div>
     </div>
@@ -275,7 +283,6 @@
   </div>
 </footer>
 
-<script src="/assets/atlas-pricing.js" defer></script>
 <script src="/assets/atlas-player.js" defer></script>
 <script src="/assets/site.js" defer></script>
 </body>

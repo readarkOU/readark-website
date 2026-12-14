@@ -201,7 +201,7 @@
     <div class="wrap section-grid">
       <div class="section-head">
         <span class="mono">06 — Fiyat</span>
-        <h2>İki plan, aylık abonelik.</h2>
+        <h2>İki plan, iki ses.</h2>
       </div>
       <div class="section-body">
         <div class="plans reveal">
@@ -210,11 +210,14 @@
               <h3>Bireysel</h3>
               <p class="for">Claude Code’u kendi bilgisayarında kullanan tek kişi için.</p>
             </div>
-            <p class="plan-price"><strong data-price="individual">Fiyat yakında</strong><span class="unit">aylık</span></p>
+            <dl class="plan-prices">
+              <div class="pp"><dt>Atlas sesi</dt><dd><strong>12 €</strong><span class="unit">aylık</span><span class="pp-note">14 gün ücretsiz deneme</span></dd></div>
+              <div class="pp"><dt>ElevenLabs sesi</dt><dd><strong>199 €</strong><span class="unit">aylık</span><span class="pp-note">Günde 60.000 ElevenLabs kontörü · deneme yok</span></dd></div>
+            </dl>
             <ul>
               <li>Mac için Atlas ve Atlas telefon uygulaması</li>
               <li>Kendi Claude hesabınızla çalışır</li>
-              <li>Aylık abonelik</li>
+              <li>Aylık abonelik, istediğiniz an iptal</li>
             </ul>
             <!-- Bireysel kayıt ödeme açılana kadar kapalı (Ömer 9 Aralık 2026 23:02). Açılınca: <a class="btn btn-solid" href="/signup?plan=individual&amp;lang=tr">Bireysel plana başla</a> -->
             <span class="btn btn-ghost is-soon" aria-disabled="true">Bireysel plan yakında</span>
@@ -224,16 +227,21 @@
               <h3>Kurumsal</h3>
               <p class="for">Ekipler için. Kişi başı bir koltuk, şirkete tek fatura.</p>
             </div>
-            <p class="plan-price"><strong data-price="business">Fiyat yakında</strong><span class="unit">koltuk başı, aylık</span></p>
+            <dl class="plan-prices">
+              <div class="pp"><dt>Atlas sesi</dt><dd><strong>25 €</strong><span class="unit">koltuk başı, aylık</span><span class="pp-note">Yıllık ödemede ayda 20 € (yılda 240 €) · 14 gün ücretsiz deneme</span></dd></div>
+              <div class="pp"><dt>ElevenLabs sesi</dt><dd><strong>249 €</strong><span class="unit">koltuk başı, aylık</span><span class="pp-note">Yıllık ödemede ayda 229 € (yılda 2.748 €) · Koltuk başı günde 60.000 ElevenLabs kontörü · deneme yok</span></dd></div>
+            </dl>
             <ul>
               <li>Her koltuk için bireysel plandaki her şey</li>
               <li>Şirket kaydı ve doğrulaması</li>
               <li>Kimin katılacağını yönetici onaylar</li>
               <li>Koltuk sayısı istendiği an değişir; fark orantılı hesaplanır</li>
+              <li>Aylık ya da yıllık ödeme</li>
             </ul>
             <a class="btn btn-ghost" href="/signup?plan=business&amp;lang=tr">Şirketini kaydet</a>
           </div>
         </div>
+        <p class="plans-note reveal">Fiyatlara KDV dahil değildir. Her plan iki ses seçeneğiyle gelir. Atlas sesi kendi ses motorumuzdur, ElevenLabs kullanmaz; bu planlar 14 gün ücretsiz denemeyle başlar. ElevenLabs sesli planlar ElevenLabs sesleriyle, günlük kontör hakkı içinde konuşur; ücretsiz denemesi yoktur.</p>
         <p class="plans-note reveal">Ödeme Paddle üzerinden alınır. Zaten kayıtlı mısınız? Aboneliğinizi yönetmek için <a href="/login?lang=tr">giriş yapın</a>.</p>
       </div>
     </div>
@@ -276,7 +284,6 @@
   </div>
 </footer>
 
-<script src="/assets/atlas-pricing.js" defer></script>
 <script src="/assets/atlas-player.js" defer></script>
 <script src="/assets/site.js" defer></script>
 </body>
