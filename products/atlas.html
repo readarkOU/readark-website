@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Atlas · readark</title>
-  <meta name="description" content="A voice assistant for busy people and small teams. Say it, and it gets done. It speaks up only when needed.">
+  <meta name="description" content="Tell Atlas what needs doing. It does the work on your computer and calls your name when it’s done.">
   <link rel="canonical" href="https://atlas.readark.eu/">
   <link rel="alternate" hreflang="en" href="https://atlas.readark.eu/">
   <link rel="alternate" hreflang="tr" href="https://atlas.readark.eu/tr/">
@@ -18,144 +18,107 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="readark">
   <meta property="og:title" content="Atlas · readark">
-  <meta property="og:description" content="Just say it. Atlas handles the rest. A voice assistant that does the work and speaks up only when something needs you.">
+  <meta property="og:description" content="Tell Atlas what needs doing. It does the work on your computer and calls your name when it’s done.">
   <meta property="og:url" content="https://atlas.readark.eu/">
   <meta property="og:image" content="https://readark.eu/assets/img/atlas/atlas-mac-en.jpg">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="/assets/img/atlas/atlas-mac-en.jpg">
-  <link rel="stylesheet" href="/assets/style.css?v=20261210">
+  <link rel="stylesheet" href="/assets/atlas.css?v=20261215">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<header class="nav" id="nav">
+<header class="top" id="nav">
   <div class="wrap">
-    <a class="brand" href="https://readark.eu/" aria-label="readark — home">
-      <img src="/assets/img/readark-white.png" alt="readark" width="1902" height="304">
+    <a class="brand" href="/" aria-label="readark Atlas">
+      <img src="/assets/img/readark-white.png" alt="readark" width="1902" height="304"><span translate="no">Atlas</span>
     </a>
-    <nav class="nav-links" id="nav-links" aria-label="Primary">
-      <a href="https://readark.eu/#about">About</a>
-      <a href="https://readark.eu/#products" aria-current="page">Products</a>
-      <a href="https://readark.eu/#team">Team</a>
+    <nav aria-label="Atlas">
       <a class="lang" href="/tr/" lang="tr" hreflang="tr" aria-label="Türkçe">TR</a>
-      <a class="cta" href="https://readark.eu/#contact">Contact</a>
+      <a class="signin" href="/login?lang=en">Sign in</a>
+      <a class="buy" href="/pricing">Buy Atlas</a>
     </nav>
-    <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
-      <span></span><span></span>
-    </button>
   </div>
 </header>
 
-<main>
-  <!-- Hero: what Atlas is, who it is for, the app itself -->
-  <section class="ax-hero">
+<main id="main">
+  <section class="hero">
     <div class="wrap">
-      <div class="crumb mono"><a href="https://readark.eu/#products">Products</a><span>/</span><span>Atlas</span></div>
       <div data-enter>
-        <p class="ax-eyebrow mono"><svg class="ax-mark" viewBox="0 0 41.102 32.21" aria-hidden="true"><path d="M41.102 0L41.102 32.21C36.172 32.17 32.182 28.16 32.182 23.22L32.182 8.99C32.182 4.05 36.172 0.04 41.102 0ZM32.182 16.091C32.182 24.978 24.978 32.182 16.091 32.182C7.204 32.182 0 24.978 0 16.091C0 7.204 7.204 0 16.091 0C24.978 0 32.182 7.204 32.182 16.091Z" fill="currentColor"/></svg><span translate="no">Atlas</span> · Voice assistant</p>
-        <h1>Just say it. <span class="thin">Atlas handles the rest.</span></h1>
-      </div>
-      <div class="ax-hero-sub" data-enter style="--d: 0.12s">
-        <p>A voice assistant for busy people and small teams. Say it, and it gets done. It speaks up only when needed.</p>
-        <div class="page-actions">
-          <a class="btn btn-solid" href="#listen">Hear Atlas
-            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5 3.2v9.6c0 .4.4.6.7.4l7.4-4.8a.5.5 0 0 0 0-.8L5.7 2.8c-.3-.2-.7 0-.7.4z"/></svg>
-          </a>
-          <a class="btn btn-solid" href="/download?lang=en">Download Atlas
-            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M7.25 2h1.5v7.2l2.7-2.7 1.06 1.06L8 12.06 3.49 7.56 4.55 6.5l2.7 2.7V2zM3 13h10v1.5H3z"/></svg>
-          </a>
-          <a class="btn btn-ghost" href="#pricing">Get Started</a>
+        <p class="name"><svg class="mark" viewBox="0 0 41.102 32.21" aria-hidden="true"><path d="M41.102 0L41.102 32.21C36.172 32.17 32.182 28.16 32.182 23.22L32.182 8.99C32.182 4.05 36.172 0.04 41.102 0ZM32.182 16.091C32.182 24.978 24.978 32.182 16.091 32.182C7.204 32.182 0 24.978 0 16.091C0 7.204 7.204 0 16.091 0C24.978 0 32.182 7.204 32.182 16.091Z" fill="currentColor"/></svg><span translate="no">Atlas</span></p>
+        <h1>Tell Atlas what needs doing.</h1>
+        <p class="sub">It does the work on your computer and calls your name when it’s done.</p>
+        <div class="actions">
+          <a class="btn btn-solid" href="/pricing">Buy Atlas</a>
+          <a class="btn btn-ghost" href="/download?lang=en">Download</a>
         </div>
       </div>
-      <div class="ax-stage" data-enter style="--d: 0.28s">
-        <figure class="ax-window">
-          <div class="ax-window-bar" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span>Atlas</span></div>
+      <div class="stage" data-enter style="--d: 0.2s">
+        <figure class="window">
+          <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i></div>
           <img src="/assets/img/atlas/atlas-mac-en.jpg" width="2000" height="1281" fetchpriority="high"
                alt="The Atlas window on a Mac: Atlas has just told Sam that the website draft is ready and a reply to the supplier is drafted. Below are two topics waiting to be told and the jobs Atlas is working on.">
         </figure>
-      </div>
-      <div class="ax-facts mono">
-        <span><i></i>Mac, Windows, iPhone, Android</span>
-        <span><i></i>English and Turkish</span>
+        <figure class="phone">
+          <img src="/assets/img/atlas/atlas-phone-en.jpg" width="780" height="1688" loading="lazy" alt="Atlas on a phone, in the middle of a conversation, with the microphone on.">
+        </figure>
       </div>
     </div>
   </section>
 
-  <!-- 01 Listen: the dealt moment -->
-  <section class="ax-sec" id="listen">
-    <div class="wrap ax-split">
+  <section class="sec" id="listen">
+    <div class="wrap split">
       <div>
-        <span class="mono label">01 — Listen</span>
         <h2>It speaks up only when it matters.</h2>
-        <p class="ax-lead">Quiet while you work. When something is done or needs you, it says your name.</p>
+        <p class="lead">Quiet while you work. When a job is done or needs your decision, it says your name.</p>
       </div>
-      <div class="ax-player" data-player data-total="18.4">
-        <div class="ax-player-top">
+      <div class="player" data-player data-total="18.4">
+        <div class="player-top">
           <button class="ax-play" type="button" data-play="Play the conversation" data-pause="Pause" data-again="Play it again">
             <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13c0 .6.6.9 1.1.6l10.2-6.5a.7.7 0 0 0 0-1.2L9.1 4.9C8.6 4.6 8 4.9 8 5.5z"/></svg>
             <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6.5" y="5" width="3.6" height="14" rx="1"/><rect x="13.9" y="5" width="3.6" height="14" rx="1"/></svg>
           </button>
           <span class="ax-play-label" aria-hidden="true">Play the conversation</span>
-          <span class="ax-time mono" aria-hidden="true">0:18</span>
+          <span class="ax-time" aria-hidden="true">0:18</span>
         </div>
         <div class="ax-meter" aria-hidden="true"></div>
         <div class="ax-progress" aria-hidden="true"><i></i></div>
         <ol class="ax-lines" aria-label="Transcript">
-          <li data-src="/assets/audio/atlas-ornek-en-1.m4a" data-dur="0.85" data-gap="80"><span class="mono">Atlas</span><span>Sam?</span></li>
-          <li class="you" data-src="/assets/audio/atlas-ornek-en-2.m4a" data-dur="0.93" data-gap="380"><span class="mono">Sam</span><span>Yes?</span></li>
-          <li data-src="/assets/audio/atlas-ornek-en-3.m4a" data-dur="3.74" data-gap="280"><span class="mono">Atlas</span><span>The new website draft is ready. It’s on your screen.</span></li>
-          <li data-src="/assets/audio/atlas-ornek-en-4.m4a" data-dur="4.46" data-gap="280"><span class="mono">Atlas</span><span>And the supplier replied. I drafted an answer for you to send.</span></li>
-          <li class="you" data-src="/assets/audio/atlas-ornek-en-5.m4a" data-dur="4.08" data-gap="330"><span class="mono">Sam</span><span>Thanks. Compare their three quotes and tell me which is best.</span></li>
-          <li data-src="/assets/audio/atlas-ornek-en-6.m4a" data-dur="2.76" data-gap="280"><span class="mono">Atlas</span><span>On it. I’ll let you know when I’m done.</span></li>
+          <li data-src="/assets/audio/atlas-ornek-en-1.m4a" data-dur="0.85" data-gap="80"><span class="who">Atlas</span><span>Sam?</span></li>
+          <li class="you" data-src="/assets/audio/atlas-ornek-en-2.m4a" data-dur="0.93" data-gap="380"><span class="who">Sam</span><span>Yes?</span></li>
+          <li data-src="/assets/audio/atlas-ornek-en-3.m4a" data-dur="3.74" data-gap="280"><span class="who">Atlas</span><span>The new website draft is ready. It’s on your screen.</span></li>
+          <li data-src="/assets/audio/atlas-ornek-en-4.m4a" data-dur="4.46" data-gap="280"><span class="who">Atlas</span><span>And the supplier replied. I drafted an answer for you to send.</span></li>
+          <li class="you" data-src="/assets/audio/atlas-ornek-en-5.m4a" data-dur="4.08" data-gap="330"><span class="who">Sam</span><span>Thanks. Compare their three quotes and tell me which is best.</span></li>
+          <li data-src="/assets/audio/atlas-ornek-en-6.m4a" data-dur="2.76" data-gap="280"><span class="who">Atlas</span><span>On it. I’ll let you know when I’m done.</span></li>
         </ol>
       </div>
     </div>
   </section>
 
-  <!-- 02 Your day -->
-  <section class="ax-sec">
+  <section class="sec">
     <div class="wrap">
-      <span class="mono label">02 — Your day</span>
       <h2>Talk to it like a colleague.</h2>
-      <ul class="ax-day">
-        <li><span class="mono">01</span><q>Where did we leave off?</q><p>What happened while you were away, in a minute.</p></li>
-        <li><span class="mono">02</span><q>Compare these three quotes.</q><p>It does it and tells you when it’s done.</p></li>
-        <li><span class="mono">03</span><q>Anything important in my mail?</q><p>It reads your inbox and prepares the replies.</p></li>
-        <li><span class="mono">04</span><q>Call the clinic and move my appointment.</q><p>It calls for you and tells you the result.</p></li>
-        <li><span class="mono">05</span><q>Remind me on Friday.</q><p>It reminds you when it’s time.</p></li>
-        <li><span class="mono">06</span><q>Make me a screen for my orders.</q><p>It builds a screen just for you.</p></li>
+      <ul class="say">
+        <li><q>Where did we leave off?</q><p>It tells you what happened while you were away.</p></li>
+        <li><q>Compare these three quotes.</q><p>It does the work and tells you when it’s done.</p></li>
+        <li><q>Anything important in my mail?</q><p>It reads your inbox and drafts the replies.</p></li>
+        <li><q>Call the clinic and move my appointment.</q><p>It makes the call and tells you how it went.</p></li>
+        <li><q>Remind me on Friday.</q><p>It brings it up again on Friday.</p></li>
+        <li><q>Make me a screen for my orders.</q><p>It builds the screen and opens it for you.</p></li>
       </ul>
     </div>
   </section>
 
-  <!-- 03 Results -->
-  <section class="ax-sec">
-    <div class="wrap">
-      <span class="mono label">03 — Results</span>
-      <h2>You ask. It delivers the result.</h2>
-      <ul class="ax-trust">
-        <li><span class="mono">01</span><h3>Finds the cause</h3><p>Ask for a fix and it goes to the root.</p></li>
-        <li><span class="mono">02</span><h3>Stays within budget</h3><p>It spends no more than the job needs.</p></li>
-        <li><span class="mono">03</span><h3>Checks its work</h3><p>It looks at the result before saying done.</p></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- 04 Everywhere -->
-  <section class="ax-sec">
-    <div class="wrap ax-split">
+  <section class="sec">
+    <div class="wrap split">
       <div>
-        <span class="mono label">04 — Everywhere</span>
         <h2>At your desk or on the move.</h2>
-        <p class="ax-lead">At your desk through your computer, away through your phone. One Atlas on all your devices.</p>
-        <div class="ax-devices">
-          <div><strong>Mac</strong><span class="mono">Desktop</span></div>
-          <div><strong>Windows</strong><span class="mono">Desktop</span></div>
-          <div><strong>iPhone</strong><span class="mono">Phone</span></div>
-          <div><strong>Android</strong><span class="mono">Phone</span></div>
-        </div>
+        <p class="lead">At your desk it talks through your computer, outside through your phone. It’s the same Atlas on both.</p>
+        <p class="devices"><span>Mac</span><span>Windows</span><span>iPhone</span><span>Android</span></p>
       </div>
-      <div class="ax-phone-stage">
-        <figure class="ax-phone">
+      <div class="phone-stage">
+        <figure class="phone">
           <img src="/assets/img/atlas/atlas-phone-en.jpg" width="780" height="1688" loading="lazy"
                alt="Atlas on a phone, in the middle of a conversation, with the microphone on.">
         </figure>
@@ -163,16 +126,14 @@
     </div>
   </section>
 
-  <!-- 05 Teams -->
-  <section class="ax-sec">
-    <div class="wrap ax-split">
+  <section class="sec">
+    <div class="wrap split">
       <div>
-        <span class="mono label">05 — Teams</span>
-        <h2>In a team, everyone gets an Atlas.</h2>
-        <p class="ax-lead">The Atlases ask each other the questions. Only decisions reach you.</p>
+        <h2>In a team, everyone has their own Atlas.</h2>
+        <p class="lead">The Atlases ask each other first. Only decisions reach you.</p>
       </div>
-      <div class="ax-org" role="img" aria-label="A company with a founder, two leads and four team members, each with their own Atlas. The Atlases pass questions to each other.">
-        <div class="row r1"><span class="n"><svg class="ax-mark" viewBox="0 0 41.102 32.21" aria-hidden="true"><path d="M41.102 0L41.102 32.21C36.172 32.17 32.182 28.16 32.182 23.22L32.182 8.99C32.182 4.05 36.172 0.04 41.102 0ZM32.182 16.091C32.182 24.978 24.978 32.182 16.091 32.182C7.204 32.182 0 24.978 0 16.091C0 7.204 7.204 0 16.091 0C24.978 0 32.182 7.204 32.182 16.091Z" fill="currentColor"/></svg>Founder</span></div>
+      <div class="org" role="img" aria-label="A company with a founder, two leads and four team members, each with their own Atlas. The Atlases pass questions to each other.">
+        <div class="row r1"><span class="n"><svg class="mark" viewBox="0 0 41.102 32.21" aria-hidden="true"><path d="M41.102 0L41.102 32.21C36.172 32.17 32.182 28.16 32.182 23.22L32.182 8.99C32.182 4.05 36.172 0.04 41.102 0ZM32.182 16.091C32.182 24.978 24.978 32.182 16.091 32.182C7.204 32.182 0 24.978 0 16.091C0 7.204 7.204 0 16.091 0C24.978 0 32.182 7.204 32.182 16.091Z" fill="currentColor"/></svg>Founder</span></div>
         <div class="link l2" aria-hidden="true"><b></b></div>
         <div class="row r2"><span class="n">Sales</span><span class="n">Product</span></div>
         <div class="link l4" aria-hidden="true"><b></b><b></b></div>
@@ -181,86 +142,28 @@
     </div>
   </section>
 
-
-  <section class="detail" id="pricing">
-    <div class="wrap section-grid">
-      <div class="section-head">
-        <span class="mono">06 — Pricing</span>
-        <h2>Two plans, two voices.</h2>
-      </div>
-      <div class="section-body">
-        <!-- own-soon: own voice (Atlas voice) plans not on sale yet (Ömer, 14 Dec 2026); remove the class to open them -->
-        <div class="plans own-soon reveal">
-          <div class="plan">
-            <div>
-              <h3>Individual</h3>
-            </div>
-            <dl class="plan-prices">
-              <div class="pp own"><dt>Atlas voice <span class="pp-soon">Coming soon</span></dt><dd><strong>€12</strong><span class="unit">per month</span><span class="pp-note">Yearly: €10 a month, €120 a year · 14-day free trial</span></dd></div>
-              <div class="pp"><dt>ElevenLabs voice</dt><dd><strong>€199</strong><span class="unit">per month</span><span class="pp-note">Yearly: €179 a month, €2,148 a year · 60,000 ElevenLabs credits a day</span></dd></div>
-            </dl>
-            <ul>
-              <li>Computer and phone apps</li>
-              <li>Uses your own Claude account</li>
-              <li>Cancel any time</li>
-            </ul>
-            <!-- Individual sign-up open since 15 Dec 2026 (licensing service PERSON_SIGNUP=1); only the ElevenLabs voice is on sale -->
-            <a class="btn btn-solid" href="/signup?plan=individual&amp;lang=en">Start the individual plan</a>
-          </div>
-          <div class="plan">
-            <div>
-              <h3>Business</h3>
-            </div>
-            <dl class="plan-prices">
-              <div class="pp own"><dt>Atlas voice <span class="pp-soon">Coming soon</span></dt><dd><strong>€25</strong><span class="unit">per seat, per month</span><span class="pp-note">Yearly: €20 a month, €240 a year · 14-day free trial</span></dd></div>
-              <div class="pp"><dt>ElevenLabs voice</dt><dd><strong>€249</strong><span class="unit">per seat, per month</span><span class="pp-note">Yearly: €229 a month, €2,748 a year · 60,000 ElevenLabs credits a day</span></dd></div>
-            </dl>
-            <ul>
-              <li>Everything in Individual, for each seat</li>
-              <li>Change seats any time</li>
-            </ul>
-            <a class="btn btn-ghost" href="/signup?plan=business&amp;lang=en">Register your company</a>
-          </div>
-        </div>
-        <p class="plans-note reveal">Prices exclude VAT. Billing by Paddle. Already a customer? <a href="/login?lang=en">Sign in</a>.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="next">
+  <section class="close">
     <div class="wrap">
-      <div class="box reveal">
-        <div>
-          <h2>Questions?</h2>
-          <p>Write to us. The people who build Atlas reply.</p>
-        </div>
-        <a class="btn btn-ghost" href="https://readark.eu/#contact">Talk to us
-          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-        </a>
-      </div>
-      <div class="pager">
-        <a href="https://readark.eu/products/juckbox.html">← JuckBox</a>
-        <a href="https://readark.eu/#products">All products →</a>
-      </div>
+      <h2>For you, or for your whole team.</h2>
+      <div class="actions"><a class="btn btn-solid" href="/pricing">Buy Atlas</a></div>
+      <p class="small">Already have an account? <a href="/login?lang=en">Sign in</a></p>
     </div>
   </section>
 </main>
 
-<footer class="footer">
+<footer class="foot">
   <div class="wrap">
     <div class="row">
-      <img src="/assets/img/readark-white.png" alt="readark" width="1902" height="304">
+      <a href="https://readark.eu/" aria-label="readark.eu"><img src="/assets/img/readark-white.png" alt="readark" width="1902" height="304"></a>
       <nav aria-label="Footer">
-        <a href="https://readark.eu/#about">About</a>
-        <a href="https://readark.eu/#products">Products</a>
-        <a href="https://readark.eu/#team">Team</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/download?lang=en">Download</a>
+        <a href="/terms?lang=en">Terms</a>
+        <a href="/privacy?lang=en">Privacy</a>
         <a href="https://readark.eu/#contact">Contact</a>
-        <a href="https://readark.eu/privacy.html">Privacy</a>
       </nav>
     </div>
-    <p class="legal">
-      © <span id="year">2026</span> Karaokur OÜ · Tallinn, Estonia · Registry code 17637492
-    </p>
+    <p class="legal">© <span id="year">2026</span> Karaokur OÜ · Tallinn, Estonia · Registry code 17637492</p>
   </div>
 </footer>
 
