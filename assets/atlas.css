@@ -84,7 +84,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .hero { padding: clamp(56px, 9vw, 128px) 0 clamp(72px, 9vw, 128px); }
 .hero .name { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; font-size: 17px; letter-spacing: -0.01em; color: var(--fg-2); margin-bottom: clamp(22px, 3vw, 32px); }
 .hero .name .mark { width: 24px; color: #fff; }
-.hero h1 { font-size: clamp(44px, 7.4vw, 104px); font-weight: 600; letter-spacing: -0.05em; line-height: 0.98; max-width: 12ch; text-wrap: balance; }
+.hero h1 { font-size: clamp(44px, 7.4vw, 104px); font-weight: 600; letter-spacing: -0.05em; line-height: 0.98; max-width: 15ch; text-wrap: balance; }
 .hero .sub { margin-top: clamp(22px, 2.6vw, 32px); font-size: clamp(18px, 1.6vw, 22px); line-height: 1.5; color: var(--fg-2); max-width: 36ch; text-wrap: pretty; }
 .hero .actions { margin-top: clamp(28px, 3.2vw, 40px); }
 .stage { position: relative; margin-top: clamp(56px, 7vw, 96px); isolation: isolate; }
