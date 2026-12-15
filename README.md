@@ -10,6 +10,7 @@ products/juckbox.html
 products/atlas.html         Atlas (served at atlas.readark.eu/, TR copy at atlas.readark.eu/tr/; readark.eu/products/atlas.html redirects there; links are root-relative /assets/ and absolute readark.eu): hero with the app window, a playable sample conversation, the day, devices, teams, trust, pricing (Individual, Business, each with the Atlas voice and the ElevenLabs voice; prices excl. VAT written in the page, both languages, and must match `PLANS` in the Atlas licensing service, `lisans_sunucu/hizmet.py`; Atlas voice rows say "Coming soon" while `.plans` has the class `own-soon`: remove it on both pages to open them, together with `OWN_VOICE_SALE=1` in the licensing service) → atlas.readark.eu signup and Paddle checkout
 assets/atlas-player.js      Atlas page: plays the sample conversation (assets/audio/atlas-ornek-*.m4a, fictional, Atlas voice) line by line
 assets/img/atlas/           Atlas app screenshots (Mac window, phone), taken with sample data only
+scripts/onizleme.py          Atlas page preview with all assets: python3 scripts/onizleme.py [OUTPUT_DIR] (default Atlas data folder onizleme/atlas-sade), then open atlas-*.html
 privacy.html
 tr/                         Turkish copies of the pages above (same names). Each page has an EN/TR switch in the nav and hreflang links
 signature/index.html         Gmail signatures for both founders, with a Copy button (unlisted, noindex)
