@@ -43,8 +43,12 @@ def files(ref):
         out = subprocess.run(["git", "-C", ROOT, "ls-tree", "-r", "--name-only", ref], capture_output=True, text=True,
                              check=True).stdout.split()
     else:
-        out = [os.path.relpath(os.path.join(d, f), ROOT) for d, _, fs in os.walk(ROOT) if "/." not in d + "/"
-               for f in fs]
+        # Hidden folders are skipped by their path inside the repo, not the absolute path: a checkout under a dot
+        # folder (~/.readark/wt/...) used to skip every page and pass with 0 page pairs (15 Dec 2026).
+        out = []
+        for d, ds, fs in os.walk(ROOT):
+            ds[:] = [x for x in ds if not x.startswith(".")]
+            out += [os.path.relpath(os.path.join(d, f), ROOT) for f in fs]
     return sorted(p for p in out if p.endswith(".html") and not p.startswith(SKIP))
 
 
@@ -81,6 +85,8 @@ def digest(s):
 def check(ref=None, record=None):
     errors, sync = [], {}
     fs = files(ref)
+    if not fs:   # an empty check is not a pass
+        errors.append("no pages found (wrong folder or ref?)")
     en = [p for p in fs if not p.startswith("tr/")]
     tr = [p for p in fs if p.startswith("tr/")]
     for p in en:
