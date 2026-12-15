@@ -2,7 +2,7 @@
 # Deploy readark.eu to the Contabo VPS.
 #
 #   bash scripts/deploy.sh          # ships HEAD
-#   bash scripts/deploy.sh <ref>    # ships a branch or commit
+#   bash scripts/deploy.sh <ref>    # ships a branch or commit (site files and config both from that commit)
 #
 # Ships `git archive` of the commit (so .gitattributes export-ignore decides what goes:
 # no signature page, no README, no deploy files) into /opt/readark/www/site, swapping the
@@ -25,9 +25,23 @@ if ! git diff --quiet || ! git diff --cached --quiet; then
   echo "Note: uncommitted changes are not shipped (git archive reads the commit)." >&2
 fi
 
+# Config files come from the same commit as the site files (git show), never from the working tree: deploying a
+# branch while another one is checked out used to leave the old nginx config live (12 Dec 2026).
+CFG="$(mktemp -d)"; trap 'rm -rf "$CFG"' EXIT
+for f in docker-compose.yml nginx.conf; do
+  git show "$REF:deploy/$f" > "$CFG/$f" || { echo "deploy stopped: deploy/$f is not in $REF" >&2; exit 1; }
+done
+if [ -n "${DEPLOY_DRY_RUN:-}" ]; then   # no network: say what would be shipped (scripts/test_deploy.py)
+  echo "dry run: commit $commit"
+  for f in docker-compose.yml nginx.conf; do echo "config $f $(shasum -a 256 "$CFG/$f" | awk '{print $1}')"; done
+  exit 0
+fi
+
 echo "→ config files"
 ssh -i "$KEY" "$VPS" "mkdir -p $DIR/www"
-scp -q -i "$KEY" deploy/docker-compose.yml deploy/nginx.conf "$VPS:$DIR/"
+# nginx.conf is bind-mounted into the container as a single file: write it in place (cat >), a rename would leave
+# the container on the old copy.
+for f in docker-compose.yml nginx.conf; do ssh -i "$KEY" "$VPS" "cat > $DIR/$f" < "$CFG/$f"; done
 
 echo "→ site files: $commit"
 git archive --format=tar "$REF" | ssh -i "$KEY" "$VPS" "
