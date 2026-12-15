@@ -214,6 +214,12 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .own-soon .pp.own strong { font-size: clamp(30px, 3vw, 40px); }
 .plan .btn { margin-top: auto; align-self: flex-start; }
 .plan .plan-prices { margin-bottom: 28px; }
+/* Yan yana kartlarda öğeler satır satır hizalı (metin uzunluğundan bağımsız): alt ızgara */
+.plans { grid-template-rows: repeat(5, auto); }
+.plan { display: grid; grid-row: span 5; grid-template-rows: subgrid; align-content: start; }
+.plan .plan-prices { display: contents; }
+.plan .plan-prices .pp:first-child { margin-top: clamp(28px, 3vw, 40px); }
+.plan .btn { margin-top: 28px; align-self: end; justify-self: start; }
 .note { margin-top: 28px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; color: var(--fg-3); font-size: 15px; }
 
 /* Footer */
@@ -231,7 +237,11 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .say li { grid-template-columns: 1fr; }
 }
 @media (max-width: 760px) {
-  .plans { grid-template-columns: 1fr; }
+  .plans { grid-template-columns: 1fr; grid-template-rows: none; }
+  .plan { display: flex; flex-direction: column; grid-row: auto; }
+  .plan .plan-prices { display: block; }
+  .plan .plan-prices .pp:first-child { margin-top: 0; }
+  .plan .btn { margin-top: auto; justify-self: stretch; }
   .plan, .plan + .plan { padding: 32px 0 36px; border-left: 0; }
   .plan + .plan { border-top: 1px solid var(--line-2); }
   .plan .btn { align-self: stretch; }
