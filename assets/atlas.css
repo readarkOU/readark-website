@@ -207,11 +207,11 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .pp .amount { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
 .pp strong { font-size: clamp(44px, 5vw, 64px); font-weight: 600; letter-spacing: -0.045em; line-height: 1; font-variant-numeric: tabular-nums; }
 .pp .per { color: var(--fg-3); font-size: 15px; }
-.pp .yearly { display: block; margin-top: 10px; color: var(--fg-3); font-size: 15px; font-variant-numeric: tabular-nums; }
-.pp-soon { display: none; padding: 3px 10px; border: 1px solid var(--line-2); border-radius: 999px; font-size: 12px; font-weight: 500; color: var(--fg-2); }
-.own-soon .pp.own .pp-soon { display: inline-block; }
-.own-soon .pp.own dd { opacity: 0.42; }
-.own-soon .pp.own strong { font-size: clamp(30px, 3vw, 40px); }
+.soon { display: inline-block; margin-right: 6px; padding: 3px 10px; border: 1px solid var(--line-2); border-radius: 999px; font-size: 12px; font-weight: 500; color: var(--fg-2); }
+.lock { margin-top: clamp(32px, 4vw, 48px); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px clamp(24px, 3.6vw, 48px); }
+.lock h2 { font-size: clamp(22px, 2vw, 28px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.15; }
+.lock ul { list-style: none; margin: 0; padding: 0; color: var(--fg-2); font-size: 16px; line-height: 1.5; }
+.lock li + li { margin-top: 8px; }
 .plan .btn { margin-top: auto; align-self: flex-start; }
 .plan .plan-prices { margin-bottom: 28px; }
 /* Yan yana kartlarda öğeler satır satır hizalı (metin uzunluğundan bağımsız): alt ızgara */
@@ -238,6 +238,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 @media (max-width: 760px) {
   .plans { grid-template-columns: 1fr; grid-template-rows: none; }
+  .lock { grid-template-columns: 1fr; }
   .plan { display: flex; flex-direction: column; grid-row: auto; }
   .plan .plan-prices { display: block; }
   .plan .plan-prices .pp:first-child { margin-top: 0; }
