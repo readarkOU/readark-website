@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Fiyatlar · Atlas · readark</title>
-  <meta name="description" content="Atlas erken erişimde, açılış fiyatıyla: tek kişi için aylık 15 €, ekipler için koltuk başı 18 €, artı KDV.">
+  <meta name="description" content="Atlas yakında erken erişimde, açılış fiyatıyla: tek kişi için aylık 15 €, ekipler için koltuk başı 18 €, artı KDV.">
   <link rel="canonical" href="https://atlas.readark.eu/tr/pricing">
   <link rel="alternate" hreflang="en" href="https://atlas.readark.eu/pricing">
   <link rel="alternate" hreflang="tr" href="https://atlas.readark.eu/tr/pricing">
@@ -19,12 +19,12 @@
   <meta property="og:site_name" content="readark">
   <meta property="og:locale" content="tr_TR">
   <meta property="og:title" content="Fiyatlar · Atlas · readark">
-  <meta property="og:description" content="Atlas erken erişimde, açılış fiyatıyla: tek kişi için aylık 15 €, ekipler için koltuk başı 18 €, artı KDV.">
+  <meta property="og:description" content="Atlas yakında erken erişimde, açılış fiyatıyla: tek kişi için aylık 15 €, ekipler için koltuk başı 18 €, artı KDV.">
   <meta property="og:url" content="https://atlas.readark.eu/tr/pricing">
   <meta property="og:image" content="https://readark.eu/assets/img/atlas/atlas-mac-tr.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/atlas.css?v=20261228">
+  <link rel="stylesheet" href="/assets/atlas.css?v=20261228b">
 </head>
 <body>
 <a class="skip" href="#main">İçeriğe geç</a>
@@ -37,7 +37,7 @@
     <nav aria-label="Atlas">
       <a class="lang" href="/pricing" lang="en" hreflang="en" aria-label="English">EN</a>
       <a class="signin" href="/login?lang=tr">Giriş yap</a>
-      <a class="buy" href="/tr/pricing" aria-current="page">Satın al</a>
+      <a class="buy" href="/tr/pricing" aria-current="page">Fiyatlar</a>
     </nav>
   </div>
 </header>
@@ -46,13 +46,13 @@
   <div class="price-head">
     <div class="wrap" data-enter>
       <h1>Fiyatlar</h1>
-      <p>Atlas erken erişimde, açılış fiyatıyla.</p>
+      <p>Atlas yakında erken erişimde, açılış fiyatıyla.</p>
     </div>
   </div>
 
   <!-- Fiyatlar lisans hizmetindeki PLANS ile aynı (readark intelligence, lisans_sunucu/hizmet.py), KDV hariç.
        Erken erişim (Ömer, 28 Aralık 2026): iki plan, Atlas'ın kendi sesi, aylık; fiyat satın alınan günden 1 yıl sabit.
-       Plan düğmeleri kayda gider; Paddle ödeme penceresi kayıttan sonra hesapta açılır. -->
+       Satış kapalı (Ömer, 28 Aralık 2026 12:56): düğme yerine Yakında yazar, bağlantı yok. Açmak için bu commit geri alınır (README). -->
   <section class="pricing" id="pricing">
     <div class="wrap" data-enter style="--d: 0.12s">
       <div class="plans">
@@ -62,7 +62,7 @@
           <dl class="plan-prices">
             <div class="pp"><dt>Açılış fiyatı</dt><dd><span class="amount"><strong>15&nbsp;€</strong><span class="per">+ KDV<br>aylık</span></span></dd></div>
           </dl>
-          <a class="btn btn-solid" href="/signup?plan=individual&amp;lang=tr">Bireysel’i seç</a>
+          <span class="btn btn-soon">Yakında</span>
         </article>
         <article class="plan">
           <h2>Kurumsal</h2>
@@ -70,11 +70,11 @@
           <dl class="plan-prices">
             <div class="pp"><dt>Açılış fiyatı</dt><dd><span class="amount"><strong>18&nbsp;€</strong><span class="per">+ KDV<br>koltuk başı, aylık</span></span></dd></div>
           </dl>
-          <a class="btn btn-solid" href="/signup?plan=business&amp;lang=tr">Kurumsal’ı seç</a>
+          <span class="btn btn-soon">Yakında</span>
         </article>
       </div>
       <div class="lock">
-        <h2>Fiyatınız 1 yıl sabit.</h2>
+        <h2>Fiyatınız 1 yıl sabit kalacak.</h2>
         <ul>
           <li>Erken erişimde alırsanız fiyatınız, satın aldığınız günden başlayarak 1 yıl sabit kalır.</li>
           <li>Aboneliği bırakıp sonra dönerseniz o günkü fiyattan alırsınız.</li>
@@ -82,7 +82,7 @@
         </ul>
       </div>
       <div class="note">
-        <p>Fiyatlara KDV dahil değildir. Ödeme Paddle ile.</p>
+        <p>Fiyatlara KDV dahil değildir. Ödeme Paddle ile yapılacak.</p>
         <p>Hesabınız var mı? <a href="/login?lang=tr">Giriş yapın</a></p>
       </div>
     </div>
